@@ -1,0 +1,1 @@
+The existing website faces quite a few problems in terms of SEO. In addition, there is room for improvement when it comes to user experience. Today, website visitors have a hard time finding all the content (both recipes and products).
