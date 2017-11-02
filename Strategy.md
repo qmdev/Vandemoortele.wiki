@@ -1,0 +1,1 @@
+In collaboration with Vandemoortele, Onlyhumans will draw up a new website strategy, building on an analysis of the current website, intent mapping, user interviews as well as content analysis. Onlyhumans provides development partner Mirum Agency with the designs for desktop and mobile in Sketch files.  
